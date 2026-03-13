@@ -87,7 +87,7 @@ try:
             num = float(item)
             valid_numbers.append(num)
         except ValueError:
-            print(f"Попередження: '{item}' не є числом і буде пропущено.")
+            print(f"'{item}' не є числом і буде пропущено.")
 
     try:
         total = sum(valid_numbers)
